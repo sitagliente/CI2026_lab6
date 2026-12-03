@@ -1,5 +1,11 @@
 # CI2026_lab6 – Wumpus with Z3
 
+## Video
+
+https://drive.google.com/file/d/1pzSxbWsxf-A9DPcvgwxGaz4_we9ZZkcw/view?usp=sharing
+
+## Description 
+
 Guide an agent through a dark 4x4 cave using the Z3 solver to reason about what it perceives: grab the gold and
 climb out without falling into a pit or meeting the wumpus. Everything is in `lab6.ipynb`.
 
